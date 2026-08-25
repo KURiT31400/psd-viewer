@@ -3,7 +3,7 @@
 """
 psd_viewer.py
 ================
-PSD解析出力xlsx（CO2 PSD形式／BELMaster形式。BELMasterはCO2・N2どちらの出力にも対応）
+PSD解析出力xlsx
 をアップロードして読み込み、グラフ表示するStreamlitアプリ。
 GitHub等で公開してオンライン利用することを想定し、ローカルフォルダの参照は行わない
 （アップロードされたファイルのみを扱う）。
