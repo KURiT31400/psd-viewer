@@ -1,6 +1,6 @@
 # PSD Viewer
 
-CO2 PSD形式・BELMaster形式（xlsx）およびタブ区切りテキスト（tsv/txt/csv）のPSD解析出力を
+BELMaster形式（xlsx）およびタブ区切りテキスト（tsv/txt/csv）のPSD解析出力を
 アップロードして、任意のX軸・Y軸でグラフ表示するStreamlitアプリです。
 
 - 複数ファイルの重ね書き
